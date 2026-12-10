@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { useSettings } from '../context/SettingsContext'
 import { naira, waLink } from '../lib/format'
+import InstallPrompt from './InstallPrompt'
 import { SantaHat } from './Christmas'
 
 const links: [string, string][] = [
@@ -116,6 +117,8 @@ export default function Layout() {
           </nav>
         )}
       </header>
+
+      <InstallPrompt />
 
       <main className="flex-1"><div key={pathname} className="page-enter"><Outlet /></div></main>
 
